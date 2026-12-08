@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+*.log
+*.db
+*.session
+*.session-journal
+__pycache__/
+*.py[cod]
+.maai_runtime/
+backups/
+*.bak
+*.zip
